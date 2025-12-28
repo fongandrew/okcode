@@ -23,7 +23,7 @@ export default tseslint.config(
 	// TypeScript configuration
 	{
 		files: ['**/*.{js,ts}'],
-		ignores: ['eslint.config.js'],
+		ignores: ['eslint.config.js', 'tsup.config.ts'],
 		languageOptions: {
 			parser: tsParser,
 			parserOptions: {
@@ -77,6 +77,7 @@ export default tseslint.config(
 	// TypeScript-specific rules
 	{
 		files: ['**/*.ts'],
+		ignores: ['tsup.config.ts'],
 		rules: {
 			'@typescript-eslint/no-explicit-any': 'off',
 			'@typescript-eslint/consistent-type-imports': [

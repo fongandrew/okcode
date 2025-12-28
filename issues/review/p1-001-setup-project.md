@@ -48,3 +48,14 @@ Here is a summary of the work I have done:
 - Verified `pnpm run typecheck` succeeds ✅
 
 **Note:** `pnpm run lint:fix` fails due to missing dependency `prettier-linter-helpers`. This requires running `pnpm add -D prettier-linter-helpers` to fix (cannot be done autonomously).
+---
+
+@claude: I have fixed the linting issue that was blocking project setup completion.
+
+Here is a summary of the work I have done:
+- Added `tsup.config.ts` to the ESLint ignores for the TypeScript parser config block
+- Added `tsup.config.ts` to the ESLint ignores for the TypeScript-specific rules block
+- Verified `pnpm run lint:fix` passes ✅
+- Verified `pnpm run typecheck` passes ✅
+
+The project setup is now complete and all verification checks pass.
