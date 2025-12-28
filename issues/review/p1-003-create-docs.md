@@ -28,3 +28,14 @@ User-facing documentation. Include:
 - License
 
 Keep both files concise and practical.
+---
+
+@claude: The documentation files already existed but needed minor updates.
+
+Here is a summary of the work I have done:
+- Verified CLAUDE.md already contains all required information (project purpose, tech stack, key files, development commands, how it works)
+- Added Installation section to README.md with `npm install -g okcode` option
+- Updated README.md Usage section to show `okcode` command (for installed version)
+- Fixed license in README.md from "ISC" to "MIT" to match package.json
+- Verified lint and typecheck pass
+

@@ -2,14 +2,26 @@
 
 Grant Claude Code trust for directories from the command line.
 
+## Installation
+
+```bash
+npm install -g okcode
+```
+
+Or run directly with npx (no install needed):
+
+```bash
+npx okcode
+```
+
 ## Usage
 
 ```bash
 # Trust current directory
-npx okcode
+okcode
 
 # Trust specific path
-npx okcode /path/to/my-project
+okcode /path/to/my-project
 ```
 
 ## What It Does
@@ -28,4 +40,4 @@ Adds the directory to `~/.claude.json` with trust enabled:
 
 ## License
 
-ISC
+MIT
