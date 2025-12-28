@@ -2,6 +2,8 @@
 
 Grant Claude Code trust for directories from the command line.
 
+Should probably just be a flag on `claude` CLI itself, but this is fine.
+
 ## Installation
 
 ```bash
