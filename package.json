@@ -1,14 +1,26 @@
 {
   "name": "okcode",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "description": "CLI tool that grants Claude Code permission to operate in directories",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "okcode": "./dist/index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx src/index.ts",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "cli",
+    "claude",
+    "claude-code"
+  ],
+  "author": "afong",
+  "license": "MIT",
   "packageManager": "pnpm@10.22.0",
   "devDependencies": {
     "@eslint/js": "^9.30.1",
@@ -20,6 +32,7 @@
     "eslint-plugin-prettier": "^5.5.1",
     "eslint-plugin-simple-import-sort": "^12.1.1",
     "eslint-plugin-unused-imports": "^4.1.4",
+    "globals": "^16.5.0",
     "prettier": "^3.6.2",
     "tsup": "^8.5.1",
     "tsx": "^4.19.0",
