@@ -1,6 +1,6 @@
 {
   "name": "okcode",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "CLI tool that grants Claude Code permission to operate in directories",
   "type": "module",
   "main": "dist/index.js",
