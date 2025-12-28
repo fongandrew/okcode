@@ -51,3 +51,19 @@ okcode [<path>]
 - Zero runtime dependencies - use only Node.js built-ins (`fs`, `path`, `os`)
 - TypeScript with proper types
 - Handle edge cases gracefully
+
+---
+
+@claude: I have implemented the okcode CLI tool in `src/index.ts`.
+
+Here is a summary of the work I have done:
+- Implemented full CLI with proper TypeScript types (`ProjectConfig`, `ClaudeConfig` interfaces)
+- Added shebang `#!/usr/bin/env node` for executable usage
+- Used only Node.js built-ins (`fs`, `path`, `os`) - zero runtime dependencies
+- Handles all 5 implementation steps: parse args, read config, update config, write config, print success
+- Proper error handling for invalid JSON and write failures with exit code 1
+- Preserves existing keys in ~/.claude.json while updating projects
+
+**Blocker:** Could not run `pnpm run lint:fix` or `pnpm run typecheck` because node_modules symlinks are broken (pnpm virtual store incomplete). Need to run `pnpm install` before next iteration to verify.
+
+Created FAQ entry: `faq/missing-node-modules.md`
